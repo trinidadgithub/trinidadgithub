@@ -3,9 +3,9 @@ Hi 👋 My name is Trinidad Marroquin
 DevOps | Site Reliability Engineer | Software Engineer
 ------------------------------------------------------
 I've been in the IT for 25 years and continue to be amazed. I enjoy automating tasks, working in security, and exploring all the great things you can do with this field of engineering.
-* 🌍  I'm based in Corpus Chriti, Texas. But I'm often in San Antonio
+* 🌍  I'm based in San Antonio Metropolitan area and travel to the Corpus Christi area often 
 * ✉️  You can contact me at [trinidad.marroquin@gmail.com](mailto:trinidad.marroquin@gmail.com)
-* 🧠  I'm learning UI and presentation layers that are engaging
+* 🧠  I'm learning UI and presentation layers that are engaging as well AI infrastructure and coding.
 * 🤝  I'm open to collaborating on Anything DevOps, SRE, C programming, Front End, Database, Containers, and Container Orchestration
 
 ### Socials
